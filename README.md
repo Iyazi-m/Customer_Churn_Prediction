@@ -54,3 +54,14 @@ The improved model identified more customers who actually left, although its ove
 This project demonstrates how data analysis and machine learning can be used to understand customer behaviour and predict customer churn.
 
 The results show that class weighting improved the model's ability to identify customers who left the company.
+
+## Project Visualisations
+
+### 1. Customer Churn Distribution
+![Customer Churn Distribution](images/churn_distribution.png)
+
+### 2. Churn Rate by Contract Type
+![Churn Rate by Contract Type](images/contract_churn.png)
+
+### 3. Model Accuracy Comparison
+![Model Accuracy Comparison](images/model_accuracy_comparison.png)
