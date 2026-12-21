@@ -71,6 +71,7 @@ plt.xlabel("Contract Type")
 plt.ylabel("Churn Rate (%)")
 
 plt.tight_layout()
+plt.savefig("images/contract_churn.png")
 plt.show()
 
 #Analysing customer tenure
@@ -112,6 +113,21 @@ internet_churn = data.groupby("InternetService")["Churn"].apply(
 print(internet_churn.round(2))
 
 print(data.dtypes)
+
+# Customer Churn Distribution
+
+churn_counts = data["Churn"].value_counts()
+
+plt.figure(figsize=(7, 5))
+plt.bar(churn_counts.index, churn_counts.values)
+
+plt.title("Customer Churn Distribution")
+plt.xlabel("Customer Status")
+plt.ylabel("Number of Customers")
+
+plt.tight_layout()
+plt.savefig("images/churn_distribution.png")
+plt.show()
 
 #Removing customerID
 data = data.drop("customerID", axis=1)
@@ -231,6 +247,7 @@ for i, accuracy in enumerate(accuracies):
              ha="center")
 
 plt.tight_layout()
+plt.savefig("images/model_accuracy_comparison.png")
 plt.show()
 
 # Final project findings
